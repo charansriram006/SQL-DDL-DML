@@ -9,8 +9,6 @@ department
 marks
 Input
 
-No table exists.
-
 Answer
 CREATE TABLE Student (
     student_id INT PRIMARY KEY,
@@ -19,7 +17,7 @@ CREATE TABLE Student (
     department VARCHAR(30),
     marks INT
 );
-Output (O/P)
+Output
 
 student_id	name	age	department	marks				
 
@@ -37,7 +35,7 @@ VALUES
 (103,'David',22,'EEE',78),
 (104,'Sophia',20,'CSE',92),
 (105,'James',23,'MECH',70);
-Output (O/P)
+Output 
 student_id	name	age	department	marks
 101		John	20	CSE	85
 102		Emma	21	ECE	90
@@ -51,7 +49,7 @@ Add a new column called email.
 Answer
 ALTER TABLE Student
 ADD email VARCHAR(100);
-Output (O/P)
+Output 
 student_id	name	age	department	marks	email
 101		John	20	CSE		85	
 102		Emma	21	ECE		90	
@@ -66,7 +64,7 @@ Answer
 UPDATE Student
 SET marks = 88
 WHERE name='David';
-Output (O/P)
+Output 
 student_id	name	age	department	marks
 101		John	20	CSE		85
 102		Emma	21	ECE		90
@@ -80,7 +78,7 @@ Rename department to branch.
 Answer
 ALTER TABLE Student
 RENAME COLUMN department TO branch;
-Output (O/P)
+Output 
 student_id	name	age	branch	marks
 101		John	20	CSE	85
 102		Emma	21	ECE	90
@@ -94,7 +92,7 @@ Delete the student named James.
 Answer
 DELETE FROM Student
 WHERE name='James';
-Output (O/P)
+Output 
 student_id	name	age	branch	marks
 101		John	20	CSE	85
 102		Emma	21	ECE	90
@@ -107,8 +105,8 @@ Change the data type of marks to DECIMAL(5,2).
 
 Answer
 ALTER TABLE Student
-MODIFY COLUMN marks DECIMAL(5,2);
-Output (O/P)
+MODIFY COLUMN marks DECIMAL(0,0);
+Output 
 
 Table structure becomes:
 
@@ -125,7 +123,7 @@ Answer
 INSERT INTO Student
 VALUES
 (106,'Olivia',21,'CSE',95);
-Output (O/P)
+Output 
 student_id	name	age	branch	marks
 101		John	20	CSE	85
 102		Emma	21	ECE	90
@@ -139,7 +137,7 @@ Drop the email column.
 Answer
 ALTER TABLE Student
 DROP COLUMN email;
-Output (O/P)
+Output 
 student_id	name	age	branch	marks
 101		John	20	CSE	85
 102		Emma	21	ECE	90
@@ -151,6 +149,6 @@ Delete all rows from the Student table without deleting the table.
 
 Answer
 TRUNCATE TABLE Student;
-Output (O/P)
+Output 
 student_id	name	age	branch	marks
 		
