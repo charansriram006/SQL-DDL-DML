@@ -1,0 +1,156 @@
+Q 1: CREATE TABLE
+
+Create a table named Student with the following columns:
+
+student_id (Primary Key)
+name
+age
+department
+marks
+Input
+
+No table exists.
+
+Answer
+CREATE TABLE Student (
+    student_id INT PRIMARY KEY,
+    name VARCHAR(50),
+    age INT,
+    department VARCHAR(30),
+    marks INT
+);
+Output (O/P)
+
+student_id	name	age	department	marks				
+
+Q 2: INSERT
+
+Insert the following records.
+
+Input
+student_id	name	age	department	marks				
+Answer
+INSERT INTO Student
+VALUES
+(101,'John',20,'CSE',85),
+(102,'Emma',21,'ECE',90),
+(103,'David',22,'EEE',78),
+(104,'Sophia',20,'CSE',92),
+(105,'James',23,'MECH',70);
+Output (O/P)
+student_id	name	age	department	marks
+101		John	20	CSE	85
+102		Emma	21	ECE	90
+103		David	22	EEE	78
+104		Sophia	20	CSE	92
+105		James	23	MECH	70
+Q 3: ADD COLUMN
+
+Add a new column called email.
+
+Answer
+ALTER TABLE Student
+ADD email VARCHAR(100);
+Output (O/P)
+student_id	name	age	department	marks	email
+101		John	20	CSE		85	
+102		Emma	21	ECE		90	
+103		David	22	EEE		78			
+104		Sophia	20	CSE		92	
+105		James	23	MECH		70	
+Q 4: UPDATE
+
+Update David's marks to 88.
+
+Answer
+UPDATE Student
+SET marks = 88
+WHERE name='David';
+Output (O/P)
+student_id	name	age	department	marks
+101		John	20	CSE		85
+102		Emma	21	ECE		90
+103		David	22	EEE		88
+104		Sophia	20	CSE		92
+105		James	23	MECH		70
+Q 5: RENAME COLUMN
+
+Rename department to branch.
+
+Answer
+ALTER TABLE Student
+RENAME COLUMN department TO branch;
+Output (O/P)
+student_id	name	age	branch	marks
+101		John	20	CSE	85
+102		Emma	21	ECE	90
+103		David	22	EEE	88
+104		Sophia	20	CSE	92
+105		James	23	MECH	70
+Q 6: DELETE
+
+Delete the student named James.
+
+Answer
+DELETE FROM Student
+WHERE name='James';
+Output (O/P)
+student_id	name	age	branch	marks
+101		John	20	CSE	85
+102		Emma	21	ECE	90
+103		David	22	EEE	88
+104		Sophia	20	CSE	92
+Q 7: MODIFY COLUMN
+
+Change the data type of marks to DECIMAL(5,2).
+
+
+Answer
+ALTER TABLE Student
+MODIFY COLUMN marks DECIMAL(5,2);
+Output (O/P)
+
+Table structure becomes:
+
+student_id	name	age	branch	marks (DECIMAL)
+101		John	20	CSE	85.00
+102		Emma	21	ECE	90.00
+103		David	22	EEE	88.00
+104		Sophia	20	CSE	92.00
+Q 8: INSERT NEW RECORD
+
+Insert Olivia record.
+
+Answer
+INSERT INTO Student
+VALUES
+(106,'Olivia',21,'CSE',95);
+Output (O/P)
+student_id	name	age	branch	marks
+101		John	20	CSE	85
+102		Emma	21	ECE	90
+103		David	22	EEE	88
+104		Sophia	20	CSE	92
+106		Olivia	21	CSE	95
+Q 9: DROP COLUMN
+
+Drop the email column.
+
+Answer
+ALTER TABLE Student
+DROP COLUMN email;
+Output (O/P)
+student_id	name	age	branch	marks
+101		John	20	CSE	85
+102		Emma	21	ECE	90
+103		David	22	EEE	88
+104		Sophia	20	CSE	92
+Q 10: TRUNCATE
+
+Delete all rows from the Student table without deleting the table.
+
+Answer
+TRUNCATE TABLE Student;
+Output (O/P)
+student_id	name	age	branch	marks
+		
